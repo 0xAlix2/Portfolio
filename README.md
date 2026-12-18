@@ -22,14 +22,14 @@
 
 | Project                  | Firm               | Date    | Category                                |
 | ------------------------ | ------------------ | ------- | --------------------------------------- |
-| Ostium                   | Pashov             | 2026-12 | Perpetuals, RWA                         |
-| KittenSwap               | Pashov             | 2026-12 | ve33 DEX, Bridge                        |
+| Ostium                   | Pashov Audit Group | 2026-12 | Perpetuals, RWA                         |
+| KittenSwap               | Pashov Audit Group | 2026-12 | ve33 DEX, Bridge                        |
 | Accountable              | Adevar Labs        | 2026-11 | Solana, Vault, Oracle                   |
 | Maple                    | Sherlock           | 2026-11 | Web 2 Pentest                           |
 | Atum Stellar Escrow      | Cyfrin             | 2026-11 | Stellar, Escrow, Cross-chain Settlement |
 | Benqi FIFO Withdrawals   | Cyfrin             | 2026-11 | Liquid Staking, Withdrawal Queue        |
 | Goo                      | CD Security        | 2026-11 | DEX Aggregator, Uni V4                  |
-| SlotShark                | Pashov             | 2026-10 | Web 2 Pentest                           |
+| SlotShark                | Pashov Audit Group | 2026-10 | Web 2 Pentest                           |
 | Sodax                    | Sherlock           | 2026-10 | Web 2 Pentest                           |
 | Matrixdock MAIC          | Cyfrin             | 2026-10 | RWA, Tokenized Credit, Compliance       |
 | Yieldy                   | Cyfrin             | 2026-10 | ERC-4337, Yield Automation, ERC-4626    |
